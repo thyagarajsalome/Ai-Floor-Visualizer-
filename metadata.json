@@ -1,0 +1,7 @@
+{
+  "name": "AI Floor Visualizer",
+  "description": "Upload a photo of your room, and our AI will help you visualize new flooring options from top retailers. See how different styles look in your own space before you buy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
